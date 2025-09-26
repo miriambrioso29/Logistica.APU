@@ -1,0 +1,6 @@
+@Logistica.APU_HostAddress = http://localhost:5169
+
+GET {{Logistica.APU_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
